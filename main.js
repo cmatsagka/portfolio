@@ -626,7 +626,7 @@ module.exports = __webpack_require__.p + "assets/9b1bef8366e7602e6d56.webp";
   \**************************************************/
 (module, __unused_webpack_exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "assets/fdbf5d8a8bc13827fbbd.webp";
+module.exports = __webpack_require__.p + "assets/40b00541f07615dc39c3.webp";
 
 /***/ },
 
@@ -636,7 +636,7 @@ module.exports = __webpack_require__.p + "assets/fdbf5d8a8bc13827fbbd.webp";
   \**************************************************/
 (module, __unused_webpack_exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "assets/5377786af0c3ca4d36ac.webp";
+module.exports = __webpack_require__.p + "assets/bc0a5404a37b40234ac6.webp";
 
 /***/ },
 
